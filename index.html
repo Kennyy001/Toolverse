@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0f">
+  <meta name="description" content="TOOLVERSE — free online tools that make life easier. Image, text, developer and calculator utilities in one place.">
+  <title>TOOLVERSE — Tools That Make Life Easier</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/toolverse-tv-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-glow"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="TOOLVERSE home">
+      <img class="brand-icon" src="assets/toolverse-tv-icon.png" alt="TOOLVERSE TV emblem">
+      <img class="brand-wordmark" src="assets/toolverse-logo.png" alt="TOOLVERSE — Tools That Make Life Easier">
+    </a>
+    <nav class="desktop-nav">
+      <a href="#tools">Tools</a><a href="#categories">Categories</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">☼</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY DIGITAL TOOLKIT</div>
+        <h1>Tools that make<br><span>life easier.</span></h1>
+        <p>Useful, fast and free tools for everyday tasks. No account. No paid API keys. Just get things done.</p>
+        <div class="hero-search">
+          <span>⌕</span><input id="searchInput" type="search" placeholder="Search 30+ tools..." autocomplete="off">
+          <button id="searchBtn">Search</button>
+        </div>
+        <div class="hero-meta"><span>✓ Free to use</span><span>✓ Browser-based tools</span><span>✓ Mobile friendly</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-monogram"><img src="assets/toolverse-tv-icon.png" alt=""></div>
+        <div class="float-chip chip-a">PDF</div><div class="float-chip chip-b">⌘</div>
+        <div class="float-chip chip-c">▧</div><div class="float-chip chip-d">#</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>⚡</b><span>Quick results</span></div><div><b>◈</b><span>Privacy-first</span></div>
+      <div><b>▣</b><span>Works on any device</span></div><div><b>∞</b><span>Free core tools</span></div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">EXPLORE TOOLVERSE</div><h2>Find the right <span>tool.</span></h2><p>Pick a tool and start working instantly.</p></div>
+        <div class="tool-count" id="toolCount">30+ TOOLS</div>
+      </div>
+      <div class="category-row" id="categories">
+        <button class="category active" data-category="All">All tools</button>
+        <button class="category" data-category="Text">Text</button>
+        <button class="category" data-category="Calculators">Calculators</button>
+        <button class="category" data-category="Developer">Developer</button>
+        <button class="category" data-category="Generators">Generators</button>
+        <button class="category" data-category="Converters">Converters</button>
+      </div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <div class="empty-state hidden" id="emptyState">No tools found. Try another search.</div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-mark"><img src="assets/toolverse-tv-icon.png" alt="TOOLVERSE emblem"></div>
+      <div><div class="eyebrow">WHY TOOLVERSE</div><h2>Less effort.<br><span>More done.</span></h2>
+      <p>TOOLVERSE brings practical digital utilities together in one simple place. Most tools process your input directly in your browser, helping keep your files and text on your device.</p></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><img src="assets/toolverse-tv-icon.png" alt=""><strong>TOOL<span>VERSE</span></strong></div>
+    <p>Tools That Make Life Easier.</p><small>© <span id="year"></span> TOOLVERSE. Built for everyday usefulness.</small>
+  </footer>
+
+  <div class="modal-backdrop hidden" id="toolModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head"><div><div class="eyebrow" id="modalCategory">TOOL</div><h3 id="modalTitle">Tool name</h3></div><button class="close-btn" id="closeModal" aria-label="Close">×</button></div>
+      <div id="toolBody"></div>
+      <div class="modal-note">Your input is processed locally in this browser unless a tool explicitly says otherwise.</div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
